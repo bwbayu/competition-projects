@@ -1,0 +1,12 @@
+[submodule "AI Job Matching"]
+	path = AI Job Matching
+	url = https://github.com/bwbayu/JobFitte
+	branch = main
+[submodule "Clothing Multilabel Classification"]
+	path = Clothing Multilabel Classification
+	url = https://github.com/Khaairi/Clothing_Multilabel_Classification
+	branch = main
+[submodule "Product Clustering"]
+	path = Product Clustering
+	url = https://github.com/bwbayu/product_name_clustering
+	branch = main
